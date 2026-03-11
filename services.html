@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Novapex Services - High-performance digital strategies including Social Media, Content Creation, and Brand Growth tailored for the South African market.">
+    <title>Our Services | Novapex Marketing Agency</title>
+
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="globals.css">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="bg-black">
+
+    <!-- Intelligent Preloader -->
+    <div id="preloader">
+        <img src="LOGO.jpeg" alt="Novapex Logo" class="loader-logo">
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="fixed w-full z-50 glass-nav py-8 transition-all duration-300">
+        <div class="container mx-auto px-6 md:px-12 flex justify-between items-center">
+            <a href="index.html" class="logo-container">
+                <img src="LOGO.jpeg" alt="Novapex" class="nav-logo">
+            </a>
+
+            <nav class="hidden md:flex space-x-12 uppercase text-sm font-bold tracking-widest">
+                <a href="index.html" class="hover-red">Home</a>
+                <a href="services.html" class="hover-red text-red-600">Services</a>
+                <a href="contact.html" class="hover-red">Contact</a>
+            </nav>
+
+            <button id="menu-btn" class="md:hidden text-white text-3xl">
+                <i class="fa-solid fa-bars-staggered"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu"
+        class="fixed inset-0 bg-black z-[100] translate-x-full transition-transform flex flex-col items-center justify-center space-y-8 uppercase text-2xl font-black">
+        <button id="close-btn" class="absolute top-10 right-10 text-white text-4xl">
+            <i class="fa-solid fa-times"></i>
+        </button>
+        <a href="index.html" class="hover-red">Home</a>
+        <a href="services.html" class="text-red-600">Services</a>
+        <a href="contact.html" class="hover-red">Contact</a>
+    </div>
+
+    <!-- Page Header -->
+    <section class="h-[50vh] flex items-end pb-20 bg-black relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+        <div class="absolute w-64 h-64 bg-red-600/10 rounded-full blur-3xl -top-20 -right-20"></div>
+        <div class="absolute w-96 h-96 bg-red-600/5 rounded-full blur-[100px] bottom-10 left-10"></div>
+
+        <div class="container mx-auto px-6 md:px-12 relative z-10">
+            <div class="reveal">
+                <h1 class="text-7xl md:text-9xl font-black uppercase mb-6 tracking-tighter">
+                    SER<span class="text-red-600">VICES.</span>
+                </h1>
+                <p class="text-gray-400 text-xl max-w-2xl font-bold uppercase tracking-widest leading-loose">
+                    Strategic dominance across all digital fronts.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Breakdown -->
+    <section class="bg-black pt-10">
+        <div class="container mx-auto px-6 md:px-12">
+            <div class="grid grid-cols-1 gap-32">
+
+                <!-- Social Media Dominance -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center reveal">
+                    <div>
+                        <div class="text-red-600 mb-8 text-5xl font-black">01</div>
+                        <h2 class="text-4xl md:text-5xl font-black mb-8 uppercase tracking-tight">Social Media
+                            <br>Dominance.
+                        </h2>
+                        <p class="text-gray-400 text-xl mb-10 leading-relaxed">
+                            We don't just post; we create conversations. Our social media strategies are tailored to the
+                            South African audience—leveraging platform nuances to drive engagement and conversion on
+                            TikTok, Instagram, and LinkedIn.
+                        </p>
+                        <ul class="space-y-4 text-gray-300 font-bold uppercase tracking-widest text-sm">
+                            <li class="flex items-center"><i class="fa-solid fa-check text-red-600 mr-4"></i> Viral
+                                Campaign Strategy</li>
+                            <li class="flex items-center"><i class="fa-solid fa-check text-red-600 mr-4"></i> Local
+                                Influencer Partnerships</li>
+                            <li class="flex items-center"><i class="fa-solid fa-check text-red-600 mr-4"></i> Community
+                                Management</li>
+                            <li class="flex items-center"><i class="fa-solid fa-check text-red-600 mr-4"></i>
+                                Performance Ad Management</li>
+                        </ul>
+                    </div>
+                    <div class="bg-zinc-900 border border-white/10 p-12 relative overflow-hidden group">
+                        <div
+                            class="absolute -right-20 -bottom-20 text-[200px] font-black text-white/5 selection:bg-transparent pointer-events-none group-hover:text-red-600/10 transition-colors">
+                            SOCIAL</div>
+                        <i
+                            class="fa-solid fa-hashtag text-8xl text-red-600 mb-12 transform group-hover:scale-110 transition-transform"></i>
+                        <img src="assets/featured.png" alt="Social Media Strategy Preview"
+                            class="w-full grayscale opacity-50 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-700">
+                    </div>
+                </div>
+
+                <!-- Content Creation -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center reveal">
+                    <div
+                        class="order-2 lg:order-1 bg-zinc-900 border border-white/10 p-12 relative overflow-hidden group">
+                        <div
+                            class="absolute -left-20 -bottom-20 text-[200px] font-black text-white/5 selection:bg-transparent pointer-events-none group-hover:text-red-600/10 transition-colors">
+                            CONTENT</div>
+                        <i
+                            class="fa-solid fa-camera-retro text-8xl text-red-600 mb-12 transform group-hover:scale-110 transition-transform"></i>
+                        <p class="text-gray-500 font-mono text-xs uppercase mb-8">RAW // AUTHENTIC // IMPACTFUL</p>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="h-32 bg-black border border-white/5"></div>
+                            <div class="h-32 bg-red-600 border border-black/10"></div>
+                            <div class="h-32 bg-zinc-800 border border-white/5"></div>
+                            <div class="h-32 bg-black border border-white/5"></div>
+                        </div>
+                    </div>
+                    <div class="order-1 lg:order-2">
+                        <div class="text-red-600 mb-8 text-5xl font-black">02</div>
+                        <h2 class="text-4xl md:text-5xl font-black mb-8 uppercase tracking-tight">High-Impact
+                            <br>Content.
+                        </h2>
+                        <p class="text-gray-400 text-xl mb-10 leading-relaxed">
+                            Visual storytelling that commands attention. We produce high-end photography, cinematic
+                            video, and compelling copy that reflects the vibrant diversity of the South African market.
+                        </p>
+                        <ul class="space-y-4 text-gray-300 font-bold uppercase tracking-widest text-sm">
+                            <li class="flex items-center"><i class="fa-solid fa-check text-red-600 mr-4"></i> Cinematic
+                                Short-Form Video</li>
+                            <li class="flex items-center"><i class="fa-solid fa-check text-red-600 mr-4"></i>
+                                Professional Brand Photography</li>
+                            <li class="flex items-center"><i class="fa-solid fa-check text-red-600 mr-4"></i>
+                                High-Conversion Copywriting</li>
+                            <li class="flex items-center"><i class="fa-solid fa-check text-red-600 mr-4"></i> Content
+                                Distribution Strategy</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Brand Growth -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center reveal">
+                    <div>
+                        <div class="text-red-600 mb-8 text-5xl font-black">03</div>
+                        <h2 class="text-4xl md:text-5xl font-black mb-8 uppercase tracking-tight">Sustainable <br>Brand
+                            Growth.</h2>
+                        <p class="text-gray-400 text-xl mb-10 leading-relaxed">
+                            Scaling isn't just about spending more; it's about building an ecosystem. We help SA brands
+                            establish a legacy through strategic positioning and long-term market influence.
+                        </p>
+                        <div class="mt-10">
+                            <a href="contact.html" class="btn-primary">Ignite Your Growth</a>
+                        </div>
+                    </div>
+                    <div class="bg-zinc-900 border border-white/10 p-12 relative overflow-hidden group">
+                        <div
+                            class="absolute -right-20 -bottom-20 text-[200px] font-black text-white/5 selection:bg-transparent pointer-events-none group-hover:text-red-600/10 transition-colors">
+                            GROWTH</div>
+                        <i
+                            class="fa-solid fa-arrow-up-right-dots text-8xl text-red-600 mb-12 transform group-hover:scale-110 transition-transform"></i>
+                        <div class="space-y-6">
+                            <div class="h-2 w-full bg-white/5 overflow-hidden">
+                                <div class="h-full bg-red-600 w-3/4"></div>
+                            </div>
+                            <div class="h-2 w-full bg-white/5 overflow-hidden">
+                                <div class="h-full bg-red-600 w-1/2"></div>
+                            </div>
+                            <div class="h-2 w-full bg-white/5 overflow-hidden">
+                                <div class="h-full bg-red-600 w-full"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black border-t border-white/10 pt-20 pb-10 mt-32">
+        <div class="container mx-auto px-6 md:px-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-20">
+                <div class="col-span-1 md:col-span-2">
+                    <a href="index.html" class="mb-8 block">
+                        <img src="LOGO.jpeg" alt="Novapex" class="footer-stamp">
+                    </a>
+                    <p class="text-gray-400 max-w-sm mb-8 leading-relaxed">
+                        A boutique marketing agency dedicated to the South African market. We build legacies, not just
+                        likes.
+                    </p>
+                    <div class="flex space-x-6 text-2xl">
+                        <a href="#" class="hover-red"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="hover-red"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#" class="hover-red"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-xl font-bold mb-8 uppercase tracking-widest text-red-600">Explore</h4>
+                    <ul class="space-y-4 font-bold uppercase text-sm tracking-widest">
+                        <li><a href="index.html" class="hover-red">Home</a></li>
+                        <li><a href="services.html" class="hover-red text-red-600">Services</a></li>
+                        <li><a href="contact.html" class="hover-red">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-xl font-bold mb-8 uppercase tracking-widest text-red-600">Reach Out</h4>
+                    <address class="not-italic text-gray-400 space-y-4">
+                        <p>hello@novapex.co.za</p>
+                        <p>+27 (0) 11 432 9011</p>
+                        <p>Sandton, Johannesburg<br>South Africa</p>
+                    </address>
+                </div>
+            </div>
+
+            <div
+                class="flex flex-col md:flex-row justify-between items-center pt-10 border-t border-white/5 text-xs uppercase tracking-[0.2em] font-bold text-gray-500">
+                <p>&copy; 2026 Novapex South Africa. All Rights Reserved.</p>
+                <div class="mt-4 md:mt-0 space-x-8">
+                    <a href="#" class="hover:text-white transition-colors">Privacy</a>
+                    <a href="#" class="hover:text-white transition-colors">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main Script -->
+    <script src="main.js"></script>
+</body>
+
+</html>

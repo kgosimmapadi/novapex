@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Novapex - The leading South African marketing agency specializing in high-performance brand growth and digital strategy.">
+    <title>Novapex | High-Impact Marketing for SA Brands</title>
+
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="globals.css">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="bg-black">
+
+    <!-- Intelligent Preloader -->
+    <div id="preloader">
+        <img src="LOGO.jpeg" alt="Novapex Logo" class="loader-logo">
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="fixed w-full z-50 glass-nav py-8 transition-all duration-300">
+        <div class="container mx-auto px-6 md:px-12 flex justify-between items-center">
+            <a href="index.html" class="logo-container">
+                <img src="LOGO.jpeg" alt="Novapex" class="nav-logo">
+            </a>
+
+            <nav class="hidden md:flex space-x-12 uppercase text-sm font-bold tracking-widest">
+                <a href="index.html" class="hover-red text-red-600">Home</a>
+                <a href="services.html" class="hover-red">Services</a>
+                <a href="contact.html" class="hover-red">Contact</a>
+            </nav>
+
+            <button id="menu-btn" class="md:hidden text-white text-3xl">
+                <i class="fa-solid fa-bars-staggered"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu"
+        class="fixed inset-0 bg-black z-[100] translate-x-full transition-transform flex flex-col items-center justify-center space-y-8 uppercase text-2xl font-black">
+        <button id="close-btn" class="absolute top-10 right-10 text-white text-4xl">
+            <i class="fa-solid fa-times"></i>
+        </button>
+        <a href="index.html" class="text-red-600">Home</a>
+        <a href="services.html" class="hover-red">Services</a>
+        <a href="contact.html" class="hover-red">Contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="h-screen flex items-center relative overflow-hidden pt-0 pb-0">
+        <div class="absolute inset-0 z-0">
+            <img src="assets/hero.png" alt="Marketing Agency Backdrop" class="w-full h-full object-cover opacity-40">
+            <img src="LOGO.jpeg" alt="" class="hero-watermark">
+            <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-black"></div>
+        </div>
+
+        <div class="container mx-auto px-6 md:px-12 relative z-10">
+            <div class="max-w-4xl reveal">
+                <h1 class="text-6xl md:text-8xl font-black leading-tight mb-8">
+                    DOMINANCE IN THE <br><span class="text-red-600">SA MARKET.</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-300 mb-10 max-w-2xl leading-relaxed">
+                    Novapex is a high-performance marketing collective engineered to scale South African brands through
+                    bold strategy and digital innovation.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-6">
+                    <a href="services.html" class="btn-primary flex items-center justify-center">
+                        Our Strategy <i class="fa-solid fa-arrow-right ml-3"></i>
+                    </a>
+                    <a href="contact.html" class="btn-outline flex items-center justify-center">
+                        Work With Us
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
+            <a href="#our-edge" class="text-white text-2xl"><i class="fa-solid fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- Our Edge Section -->
+    <section id="our-edge" class="bg-[#1a1a1a]">
+        <div class="container mx-auto px-6 md:px-12">
+            <div class="flex flex-col md:flex-row items-end justify-between mb-20 gap-8">
+                <div class="max-w-2xl reveal">
+                    <h2 class="text-4xl md:text-5xl font-black mb-6 uppercase tracking-tight">
+                        Redefining The <span
+                            class="text-red-600 underline decoration-4 underline-offset-8">Standard.</span>
+                    </h2>
+                    <p class="text-gray-400 text-lg">
+                        We don't just run campaigns; we build market leaders. Our approach combines data-driven
+                        precision with deep local South African cultural insights.
+                    </p>
+                </div>
+                <div class="text-7xl font-black text-white/5 uppercase hidden lg:block tracking-tighter">
+                    NOVAPEX SA
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div class="reveal delay-100 group cursor-default">
+                    <div
+                        class="w-16 h-16 bg-red-600 flex items-center justify-center mb-8 rotate-3 transition-transform group-hover:rotate-0">
+                        <i class="fa-solid fa-globe text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 uppercase">Local Context</h3>
+                    <p class="text-gray-400 leading-relaxed">
+                        Understanding the unique nuances of the South African consumer landscape from Sandton to Sea
+                        Point.
+                    </p>
+                </div>
+                <div class="reveal delay-200 group cursor-default">
+                    <div
+                        class="w-16 h-16 bg-red-600 flex items-center justify-center mb-8 -rotate-3 transition-transform group-hover:rotate-0">
+                        <i class="fa-solid fa-chart-line text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 uppercase">Results Driven</h3>
+                    <p class="text-gray-400 leading-relaxed">
+                        Metrics over vanity. We focus on ROI, conversion rates, and sustainable brand growth that
+                        impacts your bottom line.
+                    </p>
+                </div>
+                <div class="reveal delay-300 group cursor-default">
+                    <div
+                        class="w-16 h-16 bg-red-600 flex items-center justify-center mb-8 rotate-12 transition-transform group-hover:rotate-0">
+                        <i class="fa-solid fa-bolt text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 uppercase">Creative Innovation</h3>
+                    <p class="text-gray-400 leading-relaxed">
+                        Cutting-edge design and content that breaks through the noise of a saturated digital
+                        environment.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Work Teaser -->
+    <section class="bg-black relative overflow-hidden">
+        <div class="container mx-auto px-6 md:px-12">
+            <div class="reveal mb-12 flex items-center space-x-4">
+                <div class="w-12 h-1 bg-red-600"></div>
+                <span class="uppercase tracking-widest font-bold text-red-600">Featured Work</span>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="reveal">
+                    <h2 class="text-5xl md:text-6xl font-black mb-8 leading-tight">
+                        SCALING SA BRANDS TO <br><span class="text-red-600">NEW HEIGHTS.</span>
+                    </h2>
+                    <p class="text-gray-300 text-lg mb-10 leading-relaxed">
+                        From tech startups in Cape Town to retail giants in Johannesburg, we've executed campaigns that
+                        move the needle. Our work is a testament to the power of bold ideas executed with surgical
+                        precision.
+                    </p>
+                    <a href="services.html" class="flex items-center text-xl font-bold uppercase tracking-widest group">
+                        See All Case Studies
+                        <span class="ml-4 transition-transform group-hover:translate-x-2 text-red-600">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </span>
+                    </a>
+                </div>
+
+                <div class="relative reveal delay-200 group overflow-hidden">
+                    <div class="absolute inset-0 bg-red-600/20 group-hover:bg-transparent transition-all z-10"></div>
+                    <img src="assets/featured.png" alt="Featured Work"
+                        class="w-full h-auto grayscale group-hover:grayscale-0 transition-all duration-700">
+                    <div class="absolute bottom-8 left-8 z-20">
+                        <h4 class="text-2xl font-bold uppercase mb-2">The Urban Initiative</h4>
+                        <p class="text-sm font-bold text-red-600 uppercase tracking-widest">+240% Growth in 12 Months
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black border-t border-white/10 pt-20 pb-10">
+        <div class="container mx-auto px-6 md:px-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-20">
+                <div class="col-span-1 md:col-span-2">
+                    <a href="index.html" class="mb-8 block">
+                        <img src="LOGO.jpeg" alt="Novapex" class="footer-stamp">
+                    </a>
+                    <p class="text-gray-400 max-w-sm mb-8 leading-relaxed">
+                        A boutique marketing agency dedicated to the South African market. We build legacies, not just
+                        likes.
+                    </p>
+                    <div class="flex space-x-6 text-2xl">
+                        <a href="#" class="hover-red"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="hover-red"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#" class="hover-red"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-xl font-bold mb-8 uppercase tracking-widest text-red-600">Explore</h4>
+                    <ul class="space-y-4 font-bold uppercase text-sm tracking-widest">
+                        <li><a href="index.html" class="hover-red">Home</a></li>
+                        <li><a href="services.html" class="hover-red">Services</a></li>
+                        <li><a href="contact.html" class="hover-red text-white">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-xl font-bold mb-8 uppercase tracking-widest text-red-600">Reach Out</h4>
+                    <address class="not-italic text-gray-400 space-y-4">
+                        <p>hello@novapex.co.za</p>
+                        <p>+27 (0) 11 432 9011</p>
+                        <p>Sandton, Johannesburg<br>South Africa</p>
+                    </address>
+                </div>
+            </div>
+
+            <div
+                class="flex flex-col md:flex-row justify-between items-center pt-10 border-t border-white/5 text-xs uppercase tracking-[0.2em] font-bold text-gray-500">
+                <p>&copy; 2026 Novapex South Africa. All Rights Reserved.</p>
+                <div class="mt-4 md:mt-0 space-x-8">
+                    <a href="#" class="hover:text-white transition-colors">Privacy</a>
+                    <a href="#" class="hover:text-white transition-colors">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main Script -->
+    <script src="main.js"></script>
+</body>
+
+</html>
